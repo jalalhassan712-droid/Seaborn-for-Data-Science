@@ -1,0 +1,6 @@
+seaborn>=0.13
+matplotlib
+pandas
+numpy
+
+notebook
